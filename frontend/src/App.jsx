@@ -38,13 +38,13 @@ function App() {
     formData.append("file", file);
 
     try {
-      const response = await fetch(
-  `${import.meta.env.VITE_API_URL || "http://127.0.0.1:8000"}/predict`,
-  {
-    method: "POST",
-    body: formData,
-  }
-);
+      const API_URL =
+  import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+
+const response = await fetch(`${API_URL}/predict`, {
+  method: "POST",
+  body: formData,
+});
 
       if (!response.ok) {
         const details = await response.json().catch(() => ({}));
