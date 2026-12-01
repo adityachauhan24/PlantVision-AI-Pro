@@ -39,12 +39,12 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/predict",
-        {
-          method: "POST",
-          body: formData,
-        }
-      );
+  `${import.meta.env.VITE_API_URL || "http://127.0.0.1:8000"}/predict`,
+  {
+    method: "POST",
+    body: formData,
+  }
+);
 
       if (!response.ok) {
         const details = await response.json().catch(() => ({}));
