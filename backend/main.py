@@ -9,14 +9,20 @@ from backend.inference import PlantPredictor
 
 app = FastAPI(title="PlantVision AI API")
 
+import os
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        os.getenv(
+            "FRONTEND_URL",
+            "https://plant-vision-ai-pro.vercel.app"
+        ),
     ],
     allow_methods=["GET", "POST"],
-    allow_headers=["*"]
+    allow_headers=["*"],
 )
 
 predictor = PlantPredictor()
