@@ -1,0 +1,9 @@
+{
+    "model": "models/plantseg_mobilenetv2_finetuned.keras",
+    "threshold": 0.35,
+    "test_images": 1446,
+    "mean_dice": 0.6431774034293074,
+    "mean_iou": 0.520875672933752,
+    "mean_precision": 0.6647035939688367,
+    "mean_recall": 0.7308312284961034
+}

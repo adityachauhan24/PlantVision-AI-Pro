@@ -1,0 +1,7 @@
+{
+  "model": "EfficientNetB0",
+  "dataset": "PlantVillage",
+  "test_images": 1557,
+  "accuracy": 0.9190751445086706,
+  "macro_f1": 0.9121557295229229
+}

@@ -1,0 +1,6 @@
+{
+  "model": "plantseg_unet_improved.keras",
+  "threshold": 0.35,
+  "validation_dice": 0.5616,
+  "validation_iou": 0.4366
+}

@@ -1,28 +1,47 @@
 
-# Python virtual environment
+# Python
 venv/
 .venv/
 __pycache__/
-*.pyc
-
-# Environment variables
+*.py[cod]
+.pytest_cache/
 .env
 .env.*
-
-# Dataset
-data/*
-!data/.gitkeep
-
-# Trained models
-models/*
-!models/.gitkeep
-
-# Jupyter
-.ipynb_checkpoints/
+!.env.example
 
 # React
+node_modules/
 frontend/node_modules/
 frontend/dist/
+dist/
+.vite/
+
+# Large datasets
+data/
+*.zip
+*.tfrecord
+*.tfrecord-*
+
+# Trained models (stored separately)
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.onnx
+
+# Large generated reports
+reports/*.csv
+reports/*.png
+reports/*.jpg
+reports/multicrop_duplicate_review/
+reports/multicrop_image_hashes.csv
 
 # Temporary files
 *.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Local experiment backups
+experiments/model_archive/
+experiments/report_archive/
